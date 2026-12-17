@@ -1,0 +1,12 @@
+Bubble sort in Python works by repeatedly stepping through a list, comparing adjacent elements, and swapping them if they are in the wrong order until the list is sorted
+How It Works
+
+• Adjacent Comparisons. The inner loop compares each pair of neighboring items (arr[j] and arr[j + 1]) and swaps them if the left item is larger.
+• Bubbling Effect. After each full pass of the inner loop, the largest unsorted value moves ("bubbles") to its proper spot at the end of the unsorted section.
+• Shrinking Range. Because the end of the list locks into place one item at a time, the inner loop checks one fewer element (n - i - 1) on every subsequent pass.
+
+Complexity Overview
+
+• Worst & Average Time (O(n²)). Occurs when the list is in reverse order or randomly shuffled, requiring nested iterations through the data.
+• Best Time (O(n)). Occurs when the list is already sorted; the swapped check exits the loop after a single pass.
+• Space (O(1)). Sorts the list in place without needing extra memory for a duplicate list.
