@@ -1,0 +1,12 @@
+Merge sort is a divide-and-conquer sorting algorithm that recursively splits a list into halves until each sublist has one element, then merges those sublists back together in sorted order   
+How It Works
+
+• Divide. The merge_sort function finds the midpoint using floor division (//) and recursively splits the list down to single-element sublists.
+• Merge. The merge helper uses two pointers (i and j) to compare elements from the sorted left and right halves, building a new combined list in ascending order.
+• Clean up. Once one half is completely added, .extend() appends any leftover elements from the remaining half without needing extra loops.
+
+Key Characteristics
+
+• Time Complexity. Runs in \(O(n \log n)\) across best, average, and worst cases, making its speed predictable regardless of how unsorted the input is.
+• Space Complexity. Requires O(n) auxiliary memory to store the temporary sublists during merging.
+• Stability. It is a stable sort (using <= in the comparison), meaning equal elements retain their original relative order
